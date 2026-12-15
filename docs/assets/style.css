@@ -63,6 +63,7 @@ h1 { font: 400 49px/1.13 var(--serif); letter-spacing: -1.5px; margin-bottom: 24
 .chinese-name { font-family: "Songti SC", "Noto Serif CJK SC", serif; font-size: 23px; margin-left: 13px; color: var(--muted); letter-spacing: 3px; vertical-align: 4px; white-space: nowrap; }
 .intro-copy > p:not(.eyebrow) { max-width: 720px; }
 .social-links { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; margin-top: 21px; font-size: 12px; }
+.social-pair { display: inline-flex; gap: inherit; }
 .social-tag { display: inline-flex; align-items: center; gap: 7px; padding: 4px 10px; border: 1px solid var(--rule); border-radius: 4px; color: var(--ink); line-height: 1.8; white-space: nowrap; transition: background .15s, border-color .15s; }
 .social-tag:hover { background: #eef3f6; border-color: #a9bccb; text-decoration: none; color: var(--accent); }
 .social-tag svg { flex-shrink: 0; }
