@@ -28,6 +28,9 @@
     section.querySelector('.eyebrow').textContent = 'Visitors';
     section.dataset.visitorState = 'ready';
   };
-  section.dataset.visitorState = 'loading';
-  map.src = source.href;
+  // A slow map server must not hold the page's load event open.
+  window.addEventListener('load', () => {
+    section.dataset.visitorState = 'loading';
+    map.src = source.href;
+  }, { once: true });
 })();
