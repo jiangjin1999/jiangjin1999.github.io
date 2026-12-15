@@ -60,6 +60,7 @@ strong { font-weight: 600; }
 .eyebrow { margin-bottom: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.8px; font-size: 10px; font-weight: 600; }
 h1, h2, h3 { margin: 0; }
 h1 { font: 400 49px/1.13 var(--serif); letter-spacing: -1.5px; margin-bottom: 24px; }
+.nickname { font-size: .78em; letter-spacing: -.025em; }
 .chinese-name { font-family: "Songti SC", "Noto Serif CJK SC", serif; font-size: 23px; margin-left: 13px; color: var(--muted); letter-spacing: 3px; vertical-align: 4px; white-space: nowrap; }
 .intro-copy > p:not(.eyebrow) { max-width: 720px; }
 .social-links { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; margin-top: 21px; font-size: 12px; }
@@ -149,6 +150,7 @@ sup { font-size: .85em; line-height: 0; }
 @media (max-width: 800px) {
   .page-shell { padding: 0 28px; }
   .intro { --portrait-size: clamp(144px, 20vw, 156px); gap: 30px; padding: 42px 0; }
+  .intro h1 { font-size: min(7vw, 49px); }
   .paper { grid-template-columns: 36px minmax(0,1fr) 150px; gap: 16px; }
   .paper-figure img { height: 100px; }
   .section-heading h2 { font-size: 25px; }
@@ -167,7 +169,7 @@ sup { font-size: .85em; line-height: 0; }
   .intro { --portrait-size: clamp(90px, 26vw, 104px); display: block; position: relative; padding-top: 35px; padding-bottom: 38px; }
   .intro .eyebrow { padding-right: calc(var(--portrait-size) + 10px); font-size: 9px; letter-spacing: 1.35px; }
   h1 { font-size: 39px; letter-spacing: -1.3px; }
-  .intro h1 { margin-bottom: 36px; padding-right: calc(var(--portrait-size) + 10px); }
+  .intro h1 { font-size: clamp(27px, 8.8vw, 39px); letter-spacing: -.032em; margin-bottom: 36px; padding-right: calc(var(--portrait-size) + 10px); }
   .chinese-name { display: block; font-size: 16px; margin-left: 1px; margin-top: 7px; letter-spacing: 3px; }
   .portrait { position: absolute; top: 36px; right: 0; margin: 0; }
   .social-links { gap: 8px; font-size: 12px; margin-top: 22px; }
@@ -217,7 +219,6 @@ sup { font-size: .85em; line-height: 0; }
   .wordmark { font-size: 18px; }
   .social-links { gap: 6px; font-size: 11px; }
   .social-tag { padding: 4px 8px; gap: 5px; }
-  .intro h1 { font-size: 35px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
