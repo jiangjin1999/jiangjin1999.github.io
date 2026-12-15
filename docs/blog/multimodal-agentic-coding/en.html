@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="From visual feedback and models as tools to robot-use agents and Real2Sim2Real. Our three-stage perspective on how coding agents can move from screens into the physical world.">
+  <meta name="author" content="Jin Jiang">
+  <meta name="color-scheme" content="light">
+  <meta property="og:title" content="A Multimodal View of Coding | Jin Jiang">
+  <meta property="og:description" content="From visual feedback and models as tools to robot-use agents and Real2Sim2Real. Our three-stage perspective on how coding agents can move from screens into the physical world.">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://jiangjin1999.github.io/blog/multimodal-agentic-coding/en.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jiangjin1999.github.io/blog/multimodal-agentic-coding/">
+  <link rel="alternate" hreflang="en" href="https://jiangjin1999.github.io/blog/multimodal-agentic-coding/en.html">
+  <link rel="alternate" hreflang="x-default" href="https://jiangjin1999.github.io/blog/multimodal-agentic-coding/">
+  <meta property="og:url" content="https://jiangjin1999.github.io/blog/multimodal-agentic-coding/en.html">
+  <meta property="article:published_time" content="2026-11-17T21:00:26+08:00">
+  <title>A Multimodal View of Coding | Jin Jiang</title>
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/style.css?v=209d07767a">
+  <link rel="stylesheet" href="../../assets/blog.css?v=6788f16ede">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-shell">
+    <header class="site-header" lang="en">
+      <a class="wordmark" href="../../" aria-label="Jin Jiang — home">Jin Jiang<span aria-hidden="true">.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="../../#research">Research</a>
+        <a href="../../#blog" aria-current="true">Blog</a>
+        <a href="../../#publications">Publications</a>
+      </nav>
+    </header>
+    <main id="main">
+    <article class="post" aria-labelledby="post-title">
+      <header class="post-heading">
+        <div class="post-tools">
+          <nav class="post-originals" aria-label="Original posts">
+            <a class="social-tag" lang="zh-CN" href="https://www.xiaohongshu.com/discovery/item/6afc54b3000000002a019258?source=webshare&amp;xhsshare=pc_web&amp;xsec_token=ABtAQezVb591d5e_snrrZYrG_8noedht-3ZIpBzWwiEFM=&amp;xsec_source=pc_share" target="_blank" rel="noopener noreferrer">小红书 <span aria-hidden="true">↗</span></a>
+<a class="social-tag" lang="en" href="https://x.com/JiangJin_PKU/status/2122676234727592326" target="_blank" rel="noopener noreferrer">X <span aria-hidden="true">↗</span></a>
+          </nav>
+          <nav class="post-languages" aria-label="Language">
+            <a lang="zh-CN" hreflang="zh-CN" href="./">中文</a> <span lang="en" aria-current="page">English</span>
+          </nav>
+        </div>
+        <h1 id="post-title">A Multimodal View of Coding</h1>
+        <p>From visual feedback and models as tools to robot-use agents and Real2Sim2Real. Our three-stage perspective on how coding agents can move from screens into the physical world.</p>
+        <time datetime="2026-11-17T21:00:26+08:00">Nov 17, 2026 · 21:00 UTC+8</time>
+      </header>
+      <div class="post-body">
+<p>We’ve been talking with some friends lately, and they found our angle rather interesting, so here are our thoughts.</p>
+
+<p>We started working on multimodal agentic coding in June. After GPT-6 came out, computer-use agents suddenly took off, and some of the research we had been doing right at the edge of model capabilities started to feel less cutting-edge (working on it alone was also pretty slow).</p>
+
+<p>But we have always looked at this from a coding angle rather than a CUA angle. Robot-use agents are becoming more common too: agents write code to control robots directly, and together with Real2Sim2Real, these are all extensions of multimodal coding into the physical world. In fact, <mark class="vision-highlight">from a coding angle, this progression is quite natural.</mark></p>
+
+<figure class="post-figure">
+  <a href="../../assets/multimodal-coding-stages.svg" target="_blank" rel="noopener">
+    <img src="../../assets/multimodal-coding-stages.svg" width="1600" height="748" alt="The three stages of multimodal coding. Observe the result, call other models as tools, then act in simulation and reality.">
+    <span>View full size ↗</span>
+  </a>
+</figure>
+
+<p>We understand it in three stages:</p>
+
+<ol class="post-outline">
+  <li><a href="#visual-feedback" lang="en">Visual as Feedback</a> with visual feedback, the model can truly run in a loop</li>
+  <li><a href="#models-as-tools" lang="en">Agent Orchestrates Models</a> let the agent call generation, perception and action models, pushing its limits further</li>
+  <li><a href="#digital-to-physical" lang="en">Bridging Digital &amp; Physical</a> build simulators and control robots with code, from the screen to the real world</li>
+</ol>
+
+<h2 id="visual-feedback"><span lang="en">01 &nbsp; Visual as Feedback</span>With visual feedback, the model can loop</h2>
+
+<p>Better visual feedback and perception let the model truly run in a loop.</p>
+
+<p>Compared with an ordinary coding agent, the key to a multimodal coding agent is visual feedback, and that greatly expands what the agent can do. Web pages, charts, slides, 3D/CAD, games… <mark class="vision-highlight">anything that runs and can be seen can go into this loop</mark>.</p>
+
+<p>Atomic multimodal abilities such as perception, grounding and diff are the foundation: seeing accurately, finding the right spot, telling what changed. Only with precise feedback can the coding loop run well.</p>
+
+<p>Of course, various workflows could already bring in visual feedback; but in the agent setting, the model is no longer just doing VQA: it can compare on its own and optimize the whole “multimodal repo”.</p>
+
+<h2 id="models-as-tools"><span lang="en">02 &nbsp; Agent Orchestrates Models</span>Let the agent call other models</h2>
+
+<p>The agent orchestrates all kinds of models (other VLMs, generative models, action models and so on), which further expands what it can do and makes it more efficient.</p>
+
+<p>Visual feedback gives the agent a huge multimodal task space. But if the agent can only look and act by itself, it not only suffers from hallucinations caused by long context, it may also need a huge amount of compute; <mark class="vision-highlight">calling other models as tools effectively improves both efficiency and quality</mark>.</p>
+
+<p>Orchestration shows up on both the input and the output side:</p>
+
+<ul>
+  <li><strong>Input</strong>: use models that are better at the job to give the agent observations from different dimensions, such as detection, segmentation, depth and reconstruction;</li>
+  <li><strong>Output</strong>: call generative models for mask inpainting or for a composition based on a grey-box model; or call an action model to control a robot arm.</li>
+</ul>
+
+<p>The first two stages lay a solid foundation for the third: visual feedback lets the agent see the result of every step, and calling models as tools lets it borrow the abilities of perception, generation and action models. Stepping into the physical world relies on exactly these two.</p>
+
+<h2 id="digital-to-physical"><span lang="en">03 &nbsp; Bridging Digital World &amp; Physical World</span>Bring the loop into the physical world</h2>
+
+<p>The first two stages keep expanding what coding agents can do, but they still live in the digital world. Naturally, we want to bring this loop into the physical world. This is also the largest and fastest-growing part of our repo.</p>
+
+<p><mark class="vision-highlight">The agentic loop is where every idea starts.</mark> Now the code controls a robot, and “look at the result, fix the code” becomes “look at what the robot did, fix the policy”.</p>
+
+<p>That is exactly what recent robot-use agents do: without training a dedicated policy, you give an off-the-shelf coding agent a terminal and the robot’s perception and motion interfaces, and it writes Python to get the robot working, watches the camera and the execution results, and rewrites the code when something fails.</p>
+
+<p>But a loop on a real robot is slow and expensive, so the natural next step is to “move” the real world into code first, and the progress of the first two stages makes Real2Sim possible; the loop can then spin fast and often in simulation, generating data and building up experience, before the skills are carried back to the real robot. And all of this, once again, comes down to the foundation model.</p>
+
+<h2 id="closing">Finally</h2>
+
+<p>The three stages build on each other. We believe that by following the path of “write code → see the result → fix it”, agents will move step by step from the screen into the real world, and <mark class="vision-highlight">move toward physical AGI</mark>.</p>
+
+<p class="post-repo"><a lang="en" href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding">Awesome Multimodal Agentic Coding <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </article>
+</main>
+    <footer class="site-footer">
+      <span>Jin Jiang <span lang="zh-CN">姜金</span></span>
+      <a href="../../#blog">← Blog</a>
+      <a href="#main">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  </div>
+</body>
+</html>
