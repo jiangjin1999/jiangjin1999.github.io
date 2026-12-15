@@ -1,3 +1,19 @@
+.page-shell { display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; }
+.site-footer { margin-top: auto; }
+.blog-list { max-width: 760px; margin: 0 auto; padding: 50px 0 64px; }
+.blog-list h1 { font-size: 42px; margin-bottom: 25px; }
+.blog-entry { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 22px; border-top: 1px solid var(--light-rule); padding: 22px 0; }
+.blog-entry time { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.blog-entry h2 { font-size: 17px; font-weight: 500; }
+.blog-en { font: italic 18px/1.5 var(--serif); border-left: 1px solid var(--rule); padding-left: 22px; }
+@media (max-width: 720px) {
+  .blog-list { padding: 32px 0 40px; }
+  .blog-list h1 { font-size: 36px; margin-bottom: 20px; }
+  .blog-entry { display: grid; gap: 6px; padding: 18px 0; }
+  .blog-entry h2 { font-size: 16px; }
+  .blog-en { border-left: 0; padding-left: 0; width: fit-content; }
+}
+
 /* Long-form reading, using the homepage's type and colors. */
 .post {
   --reading-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, "Songti SC", "Noto Serif CJK SC", "SimSun", serif;
