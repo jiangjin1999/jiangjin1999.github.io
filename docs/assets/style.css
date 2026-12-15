@@ -56,7 +56,7 @@ strong { font-weight: 600; }
 .site-header nav a:hover, .site-header nav a[aria-current] { color: var(--ink); }
 .site-header nav a[aria-current] { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 9px; }
 .site-header nav span { font-size: 11px; }
-.intro { display: grid; grid-template-columns: minmax(0, 1fr) 144px; gap: 31px 58px; padding: 47px 0 33px; }
+.intro { --portrait-size: clamp(156px, 19vw, 192px); display: grid; grid-template-columns: minmax(0, 1fr) var(--portrait-size); gap: 31px 48px; padding: 47px 0 33px; }
 .eyebrow { margin-bottom: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.8px; font-size: 10px; font-weight: 600; }
 h1, h2, h3 { margin: 0; }
 h1 { font: 400 49px/1.13 var(--serif); letter-spacing: -1.5px; margin-bottom: 24px; }
@@ -68,7 +68,7 @@ h1 { font: 400 49px/1.13 var(--serif); letter-spacing: -1.5px; margin-bottom: 24
 .social-tag:hover { background: #eef3f6; border-color: #a9bccb; text-decoration: none; color: var(--accent); }
 .social-tag svg { flex-shrink: 0; }
 .portrait { margin: 29px 0 0; text-align: left; }
-.portrait img { width: 144px; height: 144px; display: block; object-fit: cover; border-radius: 2px; }
+.portrait img { width: var(--portrait-size); height: auto; display: block; border-radius: 2px; }
 .experience-strip { border-top: 1px solid var(--rule); padding: 24px 0 32px; margin-bottom: 24px; }
 .experience-strip > .eyebrow { font-size: 9px; font-weight: 500; letter-spacing: 1.5px; margin-bottom: 14px; }
 .experience-track { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); list-style: none; margin: 0; padding: 0; }
@@ -154,8 +154,7 @@ sup { font-size: .85em; line-height: 0; }
 @media (min-width: 1500px) { .page-shell { max-width: 1100px; } .intro { column-gap: 80px; } }
 @media (max-width: 800px) {
   .page-shell { padding: 0 28px; }
-  .intro { gap: 30px; grid-template-columns: minmax(0,1fr) 128px; padding: 42px 0 42px; }
-  .portrait img { width: 128px; height: 128px; }
+  .intro { --portrait-size: clamp(144px, 20vw, 156px); gap: 30px; padding: 42px 0; }
   .paper { grid-template-columns: 36px minmax(0,1fr) 150px; gap: 16px; }
   .paper-figure img { height: 100px; }
   .section-heading h2 { font-size: 25px; }
@@ -171,13 +170,12 @@ sup { font-size: .85em; line-height: 0; }
   .site-header { min-height: 72px; }
   .site-header nav { gap: 18px; font-size: 12px; }
   .wordmark { font-size: 20px; }
-  .intro { display: block; position: relative; padding-top: 35px; padding-bottom: 38px; }
-  .intro .eyebrow { padding-right: 91px; font-size: 9px; letter-spacing: 1.35px; }
+  .intro { --portrait-size: clamp(90px, 26vw, 104px); display: block; position: relative; padding-top: 35px; padding-bottom: 38px; }
+  .intro .eyebrow { padding-right: calc(var(--portrait-size) + 10px); font-size: 9px; letter-spacing: 1.35px; }
   h1 { font-size: 39px; letter-spacing: -1.3px; }
-  .intro h1 { margin-bottom: 36px; padding-right: 83px; }
+  .intro h1 { margin-bottom: 36px; padding-right: calc(var(--portrait-size) + 10px); }
   .chinese-name { display: block; font-size: 16px; margin-left: 1px; margin-top: 7px; letter-spacing: 3px; }
   .portrait { position: absolute; top: 36px; right: 0; margin: 0; }
-  .portrait img { width: 82px; height: 82px; }
   .social-links { gap: 8px; font-size: 12px; margin-top: 22px; }
   .social-tag { min-height: 36px; padding: 4px 9px; gap: 6px; }
   .experience-strip { padding: 24px 0 30px; margin-bottom: 20px; }
