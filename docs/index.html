@@ -13,6 +13,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css?v=4dc8ae3a00">
   <link rel="stylesheet" href="assets/research.css?v=2891c143ea">
+  <link rel="stylesheet" href="assets/record.css?v=7dcdad7bcf">
   <script>
     function redirectOldLink() {
       if (location.hash === "#blog") location.replace("blog/" + location.search);
@@ -332,6 +333,31 @@
         <img src="assets/world-map.svg?v=6a44b5e701" alt="" width="408" height="204" loading="lazy">
         <span>Visitor statistics <span aria-hidden="true">↗</span></span>
       </a>
+    </section>
+    <section class="off-record" id="off-the-record" aria-labelledby="record-title">
+      <div class="record-body">
+        <h2 id="record-title">Off the record</h2>
+        <p>My kind of day off? A swim, then a road trip.</p>
+        <p>I’ll take the wheel. <a href="https://music.apple.com/us/artist/li-jian/159211091">Li Jian <span lang="zh-CN">(李健)</span></a>
+          and <a href="https://music.apple.com/us/artist/laufey/1504424880">Laufey</a> take turns on the stereo.</p>
+        <label class="record-flip">
+          <input class="sr-only" type="checkbox" role="switch" aria-label="Flip the record" aria-describedby="record-sides">
+          <span id="record-sides" hidden>Side A shows a swim in the pool. Side B shows a drive along the coast.</span>
+          <span class="record-art" aria-hidden="true">
+            <span class="vinyl"></span>
+            <span class="sleeve">
+              <img src="assets/pool.svg?v=4bb9e40a22" width="160" height="160" alt="" loading="lazy">
+              <img src="assets/coast.svg?v=70f741902a" width="160" height="160" alt="" loading="lazy">
+            </span>
+          </span>
+          <span class="flip-label" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 10a7 7 0 0 1 12.2-4.7L17 7m0-4v4h-4M17 10a7 7 0 0 1-12.2 4.7L3 13m0 4v-4h4"/>
+            </svg>
+            <span>Flip to side B</span><span>Flip to side A</span>
+          </span>
+        </label>
+      </div>
     </section>
 </main>
     <footer class="site-footer">

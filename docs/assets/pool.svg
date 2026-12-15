@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <title>Side A · Morning swim</title>
+  <defs>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#84d9cf"/>
+      <stop offset=".45" stop-color="#37b4b8"/>
+      <stop offset="1" stop-color="#147695"/>
+    </linearGradient>
+    <path id="cypress" d="M0 0v-6C-6-8-4-39 0-54 3-43 7-9 1-6v6Z"/>
+    <path id="rail" d="M0 0v-31c0-27 24-27 24-8v18"/>
+    <pattern id="ripples" width="77" height="39" patternUnits="userSpaceOnUse">
+      <path d="M3 18l10-3 12 4 18-6m13 19 11-4 8 1M38 3l7-1 13 2" fill="none" stroke="#d4fff2" stroke-width="1.3" opacity=".47"/>
+    </pattern>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".79" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <path fill="#f8e6bf" d="M0 0h240v240H0z"/>
+  <circle cx="68" cy="47" r="25" fill="#ed8755"/>
+  <path fill="#fffae2" d="M-6 33h62L35 31l-13-4-9 3-19-1zm93 9h68l-28-3-11-4-16 4z"/>
+  <path fill="#92bec0" d="M0 62 27 49l23 10 12-3 34 11 37-18 12 2 20-12 33 20 42-26v61H0Z"/>
+  <path fill="#4c8993" d="m0 67 37-5 26 8 23 3 22-1 50-14 20 3 62-13v46H0Z"/>
+  <path fill="#23616e" d="m0 70 39 3 31 7 58-6 19-5 29 2 27-10 37-4v31H0Z"/>
+  <g fill="#183f4c">
+    <use href="#cypress" transform="translate(12 85) scale(.75 1.06)"/>
+    <use href="#cypress" transform="translate(22 85) scale(.9 .8)"/>
+    <use href="#cypress" transform="translate(33 85) scale(.65 .54)"/>
+    <use href="#cypress" transform="translate(182 83) scale(.87 .82)"/>
+    <use href="#cypress" transform="translate(195 83) scale(1.25 1.26)"/>
+    <use href="#cypress" transform="translate(209 83) scale(1 1.08)"/>
+    <use href="#cypress" transform="translate(220 83) scale(.82 .68)"/>
+    <use href="#cypress" transform="translate(236 83) scale(1.3 1.44)"/>
+    <path d="M0 80q12-6 45-1l56 4 63-6q40-6 76-5v16H0Z"/>
+  </g>
+  <g stroke="#264c56" stroke-width="1.6" stroke-linecap="round" fill="none">
+    <path d="M119 23q5 0 8 4 2-5 8-7m4 11q4 0 6 3 1-3 5-5"/>
+    <path d="M119 87V77q0-8 7-5l5 4m-1 11V77q0-8 7-5l5 4"/>
+  </g>
+  <path fill="#fff2d3" d="M0 84h240v12H0z"/>
+  <path fill="#2e6376" d="M0 92h240v7H0z"/>
+  <path fill="url(#water)" d="M0 96h240v144H0z"/>
+  <path fill="#0c6482" opacity=".72" d="m39 99 4 1-60 92-4-13zm66 0h4L62 240H46zm68 0h4l-9 140h-16zm64 0h3v74z"/>
+  <path fill="url(#ripples)" d="M0 99h240v125H0z"/>
+  <g stroke="#ffeaca" fill="none">
+    <path d="M73 97 0 221M140 97l-35 132M209 97l15 136" stroke-width="3.5"/>
+    <path d="M73 97 0 221M140 97l-35 132M209 97l15 136" stroke="#ef7550" stroke-dasharray="8 8" stroke-width="4"/>
+    <path d="M14 118h21m45 8h20m49-10h25m-5 52h33M25 177h26m81 7h30m21-36h10M71 155h22" stroke-width="1.8"/>
+  </g>
+  <path d="M0 194l240 13v33H0Z" fill="#f6deb2"/>
+  <path d="M0 194l240 13v8L0 202Z" fill="#fff2d3"/>
+  <path d="M0 228l240 13M34 203 2 240m93-34-21 34m82-30-9 30m70-26 3 26" fill="none" stroke="#ceaa86" stroke-width="1.2"/>
+  <path d="m45 210 34 30h16l-45-30zm51 3 33 27h16l-44-27z" fill="#c18b6c" opacity=".58"/>
+  <path d="m66 188 50 3m-52 9 51 3" stroke="#16495c" stroke-width="5" opacity=".78"/>
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#173e54" stroke-width="8">
+      <use href="#rail" x="46" y="210"/><use href="#rail" x="97" y="213"/>
+    </g>
+    <g stroke="#fff1ce" stroke-width="2.3">
+      <use href="#rail" x="44.5" y="208.5"/><use href="#rail" x="95.5" y="211.5"/>
+    </g>
+    <path d="M60 189h19m33 3h18" stroke="#b8f3e9" stroke-width="2"/>
+  </g>
+  <path filter="url(#grain)" opacity=".14" d="M0 0h240v240H0z"/>
+</svg>
