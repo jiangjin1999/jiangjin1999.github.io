@@ -14,11 +14,14 @@
   <link rel="stylesheet" href="assets/style.css?v=c677d4bb55">
   <link rel="stylesheet" href="assets/research.css?v=2891c143ea">
   <script>
-    function redirectOldBlogLink() {
+    function redirectOldLink() {
       if (location.hash === "#blog") location.replace("blog/" + location.search);
+      if (["vision-as-a-tool", "aging-uncertainty", "code-tvt", "general-health-checks", "researchstudio-reel", "inftythink-plus", "inftythink", "mathfimer", "verifybench", "unimumer", "formaleval", "prejudge-before-think", "s3cmath", "contextual-asr", "error-robust-retrieval", "cross-modal-asr", "history-matters", "sapgraph"].includes(location.hash.slice(1))) {
+        location.replace("publications/" + location.search + location.hash);
+      }
     }
-    redirectOldBlogLink();
-    window.addEventListener("hashchange", redirectOldBlogLink);
+    redirectOldLink();
+    window.addEventListener("hashchange", redirectOldLink);
   </script>
   <script src="assets/site.js" defer></script>
   <script src="assets/globe-data.js" defer></script>
@@ -33,7 +36,7 @@
       <nav aria-label="Main navigation">
         <a href="#research">Research</a>
         <a href="blog/">Blog</a>
-        <a href="#publications">Publications</a>
+        <a href="publications/">Publications</a>
       </nav>
     </header>
     <main id="main">
@@ -183,54 +186,10 @@
           <h2 id="publications-title">selected preprints &amp; publications</h2>
           <p class="contribution-note">* denotes equal contribution.</p>
         </div>
-        <a class="all-publications" href="https://scholar.google.com/citations?user=C17NgjsAAAAJ&amp;hl=en">All publications <span aria-hidden="true">↗</span></a>
+        <a class="all-publications" href="publications/">All publications <span aria-hidden="true">→</span></a>
       </div>
       <div class="papers">
 
-    <article class="paper" id="aging-uncertainty" aria-labelledby="aging-uncertainty-title">
-      <div class="paper-year">2026</div>
-      <div class="paper-content">
-        <div class="paper-meta"><span>medRxiv 2026</span><span class="paper-status">Preprint</span></div>
-        <h3 id="aging-uncertainty-title"><a class="" href="https://www.medrxiv.org/content/10.64898/2026.09.26.26364091v3">Biological age uncertainty reveals discordant aging and predicts human healthspan</a></h3>
-        <p class="authors">Yanjun Li<sup aria-label="equal contribution">*</sup>, Guoqing Feng<sup aria-label="equal contribution">*</sup>, Shouyi Yan<sup aria-label="equal contribution">*</sup>, Qi Huang<sup aria-label="equal contribution">*</sup>, <strong>Jin Jiang</strong><sup aria-label="equal contribution">*</sup>, et al.</p>
-        <p class="paper-summary">Biological age uncertainty as a complementary measure of aging and future healthspan.</p>
-        <div class="paper-tools">
-          <a class="" href="https://www.medrxiv.org/content/10.64898/2026.09.26.26364091v3">Paper</a>
-<a class="" href="https://www.medrxiv.org/content/10.64898/2026.09.26.26364091v3.full.pdf">PDF</a>
-          <details class="paper-detail">
-            <summary>Abstract<span aria-hidden="true"> +</span></summary>
-            <div class="detail-body"><p>This study models biological age as a probability distribution, distinguishing its mean deviation from its uncertainty. Across metabolomic, proteomic, and routine blood profiles, greater uncertainty was associated with disagreement among aging signals and with subsequent mortality, healthspan loss, and multimorbidity beyond the biological age gap. External cohorts and molecular and genetic analyses examine the robustness and biological context of this measure.</p></div>
-          </details>
-
-        <details class="paper-detail citation">
-          <summary>BibTeX<span aria-hidden="true"> +</span></summary>
-          <div class="detail-body">
-            <button class="copy-button" data-copy="cite-aging-uncertainty" type="button" hidden>Copy citation</button>
-            <pre id="cite-aging-uncertainty">@article{li2026biological,
-  title = {Biological age uncertainty reveals discordant aging and predicts human healthspan},
-  author = {Li, Yanjun and Feng, Guoqing and Yan, Shouyi and Huang, Qi and Jiang, Jin and Wang, Yufei and Pei, Zeyuan and Tay, Lyn Xuan and Li, Keliang and Pan, Zean and Yuan, Zhichao and Gao, Liangcai and Ji, John S. and Ke, Limei and Gu, Kuiying and Di, Qian},
-  journal = {medRxiv},
-  year = {2026},
-  doi = {10.64898/2026.09.26.26364091},
-  url = {https://www.medrxiv.org/content/10.64898/2026.09.26.26364091v3},
-  note = {Preprint, version 3}
-}</pre>
-          </div>
-        </details>
-
-        <details class="paper-detail">
-          <summary>All authors<span aria-hidden="true"> +</span></summary>
-          <div class="detail-body full-authors">Yanjun Li<sup aria-label="equal contribution">*</sup>, Guoqing Feng<sup aria-label="equal contribution">*</sup>, Shouyi Yan<sup aria-label="equal contribution">*</sup>, Qi Huang<sup aria-label="equal contribution">*</sup>, <strong>Jin Jiang</strong><sup aria-label="equal contribution">*</sup>, Yufei Wang, Zeyuan Pei, Lyn Xuan Tay, Keliang Li, Zean Pan, Zhichao Yuan, Liangcai Gao, John S. Ji, Limei Ke, Kuiying Gu, Qian Di</div>
-        </details>
-        </div>
-      </div>
-
-        <a class="paper-figure" href="assets/aging-uncertainty-overview.png" target="_blank" rel="noopener"
-           aria-label="Enlarge figure: Biological age uncertainty reveals discordant aging and predicts human healthspan">
-          <img src="assets/aging-uncertainty-overview-preview.webp" alt="Figure 1a: probabilistic biological age models, age uncertainty, and health outcome analyses" width="224" height="140" loading="lazy" decoding="async">
-          <span class="figure-expand" aria-hidden="true">↗</span>
-        </a>
-    </article>
     <article class="paper" id="lifelong" aria-labelledby="lifelong-title">
       <div class="paper-year">2026</div>
       <div class="paper-content">
@@ -268,140 +227,6 @@
         <a class="paper-figure" href="assets/lifelong-page1-overview.png" target="_blank" rel="noopener"
            aria-label="Enlarge figure: LifeLong Digital Twin: A Unified Modeling Paradigm and Agent Harness for Event-Driven Lifelong Health State Trajectories">
           <img src="assets/lifelong-page1-overview-preview.webp" alt="LifeLong Digital Twin overview from the bottom of the first paper page: lifelong events across life stages, Health States, the Agent Harness, and health prediction tasks." width="224" height="140" loading="lazy" decoding="async">
-          <span class="figure-expand" aria-hidden="true">↗</span>
-        </a>
-    </article>
-    <article class="paper" id="code-tvt" aria-labelledby="code-tvt-title">
-      <div class="paper-year">2026</div>
-      <div class="paper-content">
-        <div class="paper-meta"><span>EMNLP 2026</span><span class="paper-status">Oral</span></div>
-        <h3 id="code-tvt-title"><a class="" href="https://aclanthology.org/2026.emnlp-main.1574/">Code-TVT: Synthesizing Test-Case-Driven Verifiable Tasks for Code Reinforcement Learning</a></h3>
-        <p class="authors"><strong>Jin Jiang</strong>, Junlong Zhang, Yuchen Yan, Ze Zhao, Changzhi Zhou, Suncong Zheng, Liangcai Gao</p>
-        <p class="paper-summary">Turning program test cases into new, execution-verifiable learning tasks.</p>
-        <div class="paper-tools">
-          <a class="" href="https://aclanthology.org/2026.emnlp-main.1574/">Paper</a>
-<a class="" href="https://aclanthology.org/2026.emnlp-main.1574.pdf">PDF</a>
-          <details class="paper-detail">
-            <summary>Abstract<span aria-hidden="true"> +</span></summary>
-            <div class="detail-body"><p>Code-TVT reformulates existing test cases into two complementary tasks: generating inputs that distinguish correct and incorrect programs, and reconstructing inputs from program outputs. Execution-based verifiers provide training signals for code reasoning and reinforcement learning.</p></div>
-          </details>
-
-        <details class="paper-detail citation">
-          <summary>BibTeX<span aria-hidden="true"> +</span></summary>
-          <div class="detail-body">
-            <button class="copy-button" data-copy="cite-code-tvt" type="button" hidden>Copy citation</button>
-            <pre id="cite-code-tvt">@inproceedings{jiang-etal-2026-code,
-    title = &quot;Code-{TVT}: Synthesizing Test-Case-Driven Verifiable Tasks for Code Reinforcement Learning&quot;,
-    author = &quot;Jiang, Jin  and
-      Zhang, Junlong  and
-      Yan, Yuchen  and
-      Zhao, Ze  and
-      Zhou, Changzhi  and
-      Zheng, Suncong  and
-      Gao, Liangcai&quot;,
-    editor = &quot;Lee, Hung-Yi  and
-      Dev, Sunipa  and
-      Li, Junyi Jessy  and
-      Elliott, Desmond&quot;,
-    booktitle = &quot;Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing&quot;,
-    month = oct,
-    year = &quot;2026&quot;,
-    address = &quot;Budapest, Hungary&quot;,
-    publisher = &quot;Association for Computational Linguistics&quot;,
-    url = &quot;https://aclanthology.org/2026.emnlp-main.1574/&quot;,
-    doi = &quot;10.18653/2026.emnlp-main.1574&quot;,
-    pages = &quot;35842--35865&quot;,
-    ISBN = &quot;979-8-89176-459-0&quot;
-}</pre>
-          </div>
-        </details>
-
-        </div>
-      </div>
-
-        <a class="paper-figure" href="assets/code-tvt.png" target="_blank" rel="noopener"
-           aria-label="Enlarge figure: Code-TVT: Synthesizing Test-Case-Driven Verifiable Tasks for Code Reinforcement Learning">
-          <img src="assets/code-tvt-preview.webp" alt="Code-TVT: edge test-case generation and input reconstruction with verifiable rewards" width="224" height="140" loading="lazy" decoding="async">
-          <span class="figure-expand" aria-hidden="true">↗</span>
-        </a>
-    </article>
-    <article class="paper" id="unimumer" aria-labelledby="unimumer-title">
-      <div class="paper-year">2025</div>
-      <div class="paper-content">
-        <div class="paper-meta"><span>NeurIPS 2025</span><span class="paper-status">Spotlight</span></div>
-        <h3 id="unimumer-title"><a class="" href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/bb992de895e886c2be79985835cb0ea4-Abstract-Conference.html">Uni-MuMER: Unified Multi-Task Fine-Tuning of Vision-Language Model for Handwritten Mathematical Expression Recognition</a></h3>
-        <p class="authors">Yu Li<sup aria-label="equal contribution">*</sup>, <span class="author-with-role"><strong>Jin Jiang</strong><sup aria-label="equal contribution">*</sup> (Project lead)</span>, Jianhua Zhu, Shuai Peng, Baole Wei, Yuxuan Zhou, Liangcai Gao</p>
-        <p class="paper-summary">A unified vision-language approach to handwritten mathematical expressions.</p>
-        <div class="paper-tools">
-          <a class="" href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/bb992de895e886c2be79985835cb0ea4-Abstract-Conference.html">Paper</a>
-<a class="" href="https://arxiv.org/abs/2505.23566">arXiv</a>
-<a class="" href="https://github.com/BFlameSwift/Uni-MuMER">Code</a>
-          <details class="paper-detail">
-            <summary>Abstract<span aria-hidden="true"> +</span></summary>
-            <div class="detail-body"><p>Uni-MuMER adapts a vision-language model to handwritten mathematical expression recognition through three complementary tasks: tree-aware chain-of-thought, error-driven learning, and symbol counting. The method combines structural reasoning and domain-specific supervision in one model.</p></div>
-          </details>
-
-        <details class="paper-detail citation">
-          <summary>BibTeX<span aria-hidden="true"> +</span></summary>
-          <div class="detail-body">
-            <button class="copy-button" data-copy="cite-unimumer" type="button" hidden>Copy citation</button>
-            <pre id="cite-unimumer">@inproceedings{li2025unimumer,
-  title = {Uni-MuMER: Unified Multi-Task Fine-Tuning of Vision-Language Model for Handwritten Mathematical Expression Recognition},
-  author = {Li, Yu and Jiang, Jin and Zhu, Jianhua and Peng, Shuai and Wei, Baole and Zhou, Yuxuan and Gao, Liangcai},
-  booktitle = {Advances in Neural Information Processing Systems},
-  volume = {38},
-  year = {2025},
-  url = {https://proceedings.neurips.cc/paper_files/paper/2025/hash/bb992de895e886c2be79985835cb0ea4-Abstract-Conference.html}
-}</pre>
-          </div>
-        </details>
-
-        </div>
-      </div>
-
-        <a class="paper-figure" href="assets/unimumer.png" target="_blank" rel="noopener"
-           aria-label="Enlarge figure: Uni-MuMER: Unified Multi-Task Fine-Tuning of Vision-Language Model for Handwritten Mathematical Expression Recognition">
-          <img src="assets/unimumer-preview.webp" alt="Uni-MuMER combines tree-aware reasoning, error-driven learning, and symbol counting" width="224" height="140" loading="lazy" decoding="async">
-          <span class="figure-expand" aria-hidden="true">↗</span>
-        </a>
-    </article>
-    <article class="paper" id="formaleval" aria-labelledby="formaleval-title">
-      <div class="paper-year">2025</div>
-      <div class="paper-content">
-        <div class="paper-meta"><span>EMNLP 2025</span><span class="paper-status">Oral</span></div>
-        <h3 id="formaleval-title"><a class="" href="https://aclanthology.org/2025.emnlp-main.855/">Do Large Language Models Excel in Complex Logical Reasoning with Formal Language?</a></h3>
-        <p class="authors"><strong>Jin Jiang</strong>, Jianing Wang, Yuchen Yan, Yang Liu, Jianhua Zhu, Mengdi Zhang, Liangcai Gao</p>
-        <p class="paper-summary">Evaluating logical reasoning across models, tasks, and formal languages.</p>
-        <div class="paper-tools">
-          <a class="" href="https://aclanthology.org/2025.emnlp-main.855/">Paper</a>
-<a class="" href="https://github.com/jiangjin1999/FormalEval">Code</a>
-          <details class="paper-detail">
-            <summary>Abstract<span aria-hidden="true"> +</span></summary>
-            <div class="detail-body"><p>FormalEval examines logical reasoning along three dimensions: the model, the task, and the format of the reasoning trajectory. It compares natural-language and formal-language reasoning, studies their limitations, and investigates how training data transfers between formats.</p></div>
-          </details>
-
-        <details class="paper-detail citation">
-          <summary>BibTeX<span aria-hidden="true"> +</span></summary>
-          <div class="detail-body">
-            <button class="copy-button" data-copy="cite-formaleval" type="button" hidden>Copy citation</button>
-            <pre id="cite-formaleval">@inproceedings{jiang2025formal,
-  title = {Do Large Language Models Excel in Complex Logical Reasoning with Formal Language?},
-  author = {Jiang, Jin and Wang, Jianing and Yan, Yuchen and Liu, Yang and Zhu, Jianhua and Zhang, Mengdi and Gao, Liangcai},
-  booktitle = {Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing},
-  pages = {16878--16903},
-  year = {2025},
-  doi = {10.18653/v1/2025.emnlp-main.855},
-  url = {https://aclanthology.org/2025.emnlp-main.855/}
-}</pre>
-          </div>
-        </details>
-
-        </div>
-      </div>
-
-        <a class="paper-figure" href="assets/formaleval.png" target="_blank" rel="noopener"
-           aria-label="Enlarge figure: Do Large Language Models Excel in Complex Logical Reasoning with Formal Language?">
-          <img src="assets/formaleval.png" alt="FormalEval evaluation dimensions: model, trajectory format, and logical reasoning task" width="224" height="140" loading="lazy" decoding="async">
           <span class="figure-expand" aria-hidden="true">↗</span>
         </a>
     </article>
