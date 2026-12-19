@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="assets/style.css?v=cbca11e334">
   <link rel="stylesheet" href="assets/research.css?v=2891c143ea">
   <link rel="stylesheet" href="assets/record.css?v=7dcdad7bcf">
+  <link rel="stylesheet" href="assets/news.css?v=75dd7d6413">
   <script>
     function redirectOldLink() {
       if (location.hash === "#blog") location.replace("blog/" + location.search);
@@ -25,6 +26,7 @@
     window.addEventListener("hashchange", redirectOldLink);
   </script>
   <script src="assets/site.js" defer></script>
+  <script src="assets/news.js?v=259171544b" defer></script>
   <script src="assets/visitors.js?v=e9a77aa6c2" defer></script>
 </head>
 <body>
@@ -77,6 +79,42 @@
       <figure class="portrait">
         <img src="assets/jin-jiang.jpg?v=374afedb96" width="256" height="256" alt="Jin Jiang" fetchpriority="high">
       </figure>
+    </section>
+    <section id="news" class="news" aria-labelledby="news-title">
+      <h2 class="eyebrow" id="news-title">News</h2>
+      <div class="news-controls" hidden>
+        <button type="button" aria-label="Previous news item" aria-controls="news-list">
+          <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M17 10H3m6-6-6 6 6 6"/></svg>
+        </button>
+        <span class="news-position" aria-hidden="true"></span>
+        <button type="button" aria-label="Next news item" aria-controls="news-list">
+          <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M3 10h14m-6-6 6 6-6 6"/></svg>
+        </button>
+      </div>
+      <ol id="news-list" class="news-list" role="list">
+        <li>
+          <time datetime="2026-12">Dec 2026</time>
+          <div>
+            <h3>Congratulations to <span>Jing Jin</span> on <a href="publications/#codeweave">CodeWeave</a>’s acceptance to <span>AAAI 2027</span>!</h3>
+            <p>This is my first paper as a corresponding author.</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2025-09">Sep 2025</time>
+          <div>
+            <h3>Our work on biological age made the <a href="#aging">cover of <i>Nature Medicine</i></a>!</h3>
+            <p>That robot with the pencil? It’s our language model, reimagined as a portrait artist.</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2025-07">Jul 2025</time>
+          <div>
+            <h3><a href="#logicpro">LogicPro</a> is out in the <span>ACL 2025</span> proceedings!</h3>
+            <p>Can a language model learn to reason by tracing a program?</p>
+          </div>
+        </li>
+      </ol>
+      <span class="news-status sr-only" role="status" aria-atomic="true"></span>
     </section>
     <section class="research-experiment" id="research" aria-labelledby="research-title">
       <header class="research-preview-heading">
