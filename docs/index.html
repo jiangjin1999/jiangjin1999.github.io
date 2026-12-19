@@ -17,7 +17,7 @@
   <script>
     function redirectOldLink() {
       if (location.hash === "#blog") location.replace("blog/" + location.search);
-      if (["vision-as-a-tool", "aging-uncertainty", "code-tvt", "general-health-checks", "researchstudio-reel", "inftythink-plus", "inftythink", "mathfimer", "verifybench", "unimumer", "formaleval", "prejudge-before-think", "s3cmath", "contextual-asr", "error-robust-retrieval", "cross-modal-asr", "history-matters", "sapgraph"].includes(location.hash.slice(1))) {
+      if (["codeweave", "vision-as-a-tool", "aging-uncertainty", "code-tvt", "general-health-checks", "researchstudio-reel", "inftythink-plus", "inftythink", "mathfimer", "verifybench", "unimumer", "formaleval", "prejudge-before-think", "s3cmath", "contextual-asr", "error-robust-retrieval", "cross-modal-asr", "history-matters", "sapgraph"].includes(location.hash.slice(1))) {
         location.replace("publications/" + location.search + location.hash);
       }
     }

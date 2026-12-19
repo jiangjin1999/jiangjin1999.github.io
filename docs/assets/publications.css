@@ -37,6 +37,7 @@
 .publication h3 a { color: var(--ink); }
 .publication h3 a:hover { color: var(--accent); }
 .publication .authors { font-size: 13px; line-height: 1.7; margin-bottom: 7px; }
+.publication .author-with-role { display: inline-block; white-space: normal; }
 .publication .paper-tools { font-size: 12px; }
 .publication .paper-detail { min-width: 0; }
 .publication[hidden] { display: none; }
@@ -60,6 +61,7 @@
   .publication .paper-tools { gap: 2px 18px; }
 }
 @media (max-width: 365px) {
+  .publication .authors { font-size: 12px; }
   .pub-note [aria-hidden] { display: none; }
   .pub-equal { display: block; }
 }
